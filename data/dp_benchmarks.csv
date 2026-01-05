@@ -1,0 +1,99 @@
+Problem,Algorithm,n,Time(seconds),Operations,Size_Group
+Fibonacci,Brute Force,5,6.729993037879467e-05,15,small
+Fibonacci,Memoization,5,1.3399869203567505e-05,9,small
+Fibonacci,Tabulation,5,8.200062438845634e-06,4,small
+Fibonacci,Optimized,5,2.800021320581436e-06,4,small
+Fibonacci,Brute Force,10,0.00018490012735128403,177,small
+Fibonacci,Memoization,10,5.350005812942982e-05,19,small
+Fibonacci,Tabulation,10,2.71000899374485e-05,9,small
+Fibonacci,Optimized,10,5.7998113334178925e-06,9,small
+Fibonacci,Brute Force,15,0.0016083000227808952,1973,small
+Fibonacci,Memoization,15,6.180000491440296e-05,29,small
+Fibonacci,Tabulation,15,1.2799864634871483e-05,14,small
+Fibonacci,Optimized,15,4.999805241823196e-06,14,small
+Fibonacci,Brute Force,20,0.020256200106814504,21891,small
+Fibonacci,Memoization,20,4.659988917410374e-05,39,small
+Fibonacci,Tabulation,20,1.5399884432554245e-05,19,small
+Fibonacci,Optimized,20,6.1998143792152405e-06,19,small
+Fibonacci,Memoization,25,0.00020319991745054722,49,medium
+Fibonacci,Tabulation,25,3.0300114303827286e-05,24,medium
+Fibonacci,Optimized,25,7.2999391704797745e-06,24,medium
+Fibonacci,Memoization,30,0.00012589991092681885,59,medium
+Fibonacci,Tabulation,30,5.910010077059269e-05,29,medium
+Fibonacci,Optimized,30,1.5900004655122757e-05,29,medium
+Fibonacci,Memoization,35,4.2400090023875237e-05,69,medium
+Fibonacci,Tabulation,35,7.759989239275455e-05,34,medium
+Fibonacci,Optimized,35,4.429998807609081e-05,34,medium
+Fibonacci,Memoization,40,0.00012769992463290691,79,medium
+Fibonacci,Tabulation,40,1.4800112694501877e-05,39,medium
+Fibonacci,Optimized,40,3.2499898225069046e-05,39,medium
+Fibonacci,Memoization,45,0.0001588999293744564,89,medium
+Fibonacci,Tabulation,45,1.4899997040629387e-05,44,medium
+Fibonacci,Optimized,45,6.400048732757568e-06,44,medium
+Fibonacci,Memoization,50,0.00013079983182251453,99,medium
+Fibonacci,Tabulation,50,5.879998207092285e-05,49,medium
+Fibonacci,Optimized,50,1.4200108125805855e-05,49,medium
+Fibonacci,Memoization,60,0.0003299000672996044,119,large
+Fibonacci,Tabulation,60,6.740004755556583e-05,59,large
+Fibonacci,Optimized,60,9.299954399466515e-06,59,large
+Fibonacci,Memoization,70,0.00047670002095401287,139,large
+Fibonacci,Tabulation,70,2.5700079277157784e-05,69,large
+Fibonacci,Optimized,70,0.00015130010433495045,69,large
+Fibonacci,Memoization,80,0.00018329988233745098,159,large
+Fibonacci,Tabulation,80,7.409998215734959e-05,79,large
+Fibonacci,Optimized,80,0.00015870016068220139,79,large
+Fibonacci,Memoization,90,0.00019360007718205452,179,large
+Fibonacci,Tabulation,90,7.469998672604561e-05,89,large
+Fibonacci,Optimized,90,1.4899997040629387e-05,89,large
+Fibonacci,Memoization,100,0.00028639985248446465,199,large
+Fibonacci,Tabulation,100,3.3499905839562416e-05,99,large
+Fibonacci,Optimized,100,2.5300076231360435e-05,99,large
+Knapsack,Brute Force,5,0.00024209986440837383,32,capacity_48
+Knapsack,Memoization,5,0.00014599994756281376,40,capacity_48
+Knapsack,Tabulation,5,0.00041550002060830593,240,capacity_48
+Knapsack,Optimized,5,0.000188400037586689,165,capacity_48
+Knapsack,Brute Force,10,0.008016900159418583,1024,capacity_47
+Knapsack,Memoization,10,0.002118400065228343,419,capacity_47
+Knapsack,Tabulation,10,0.004239399917423725,470,capacity_47
+Knapsack,Optimized,10,0.0008355998434126377,401,capacity_47
+Knapsack,Brute Force,15,0.24177170009352267,32768,capacity_105
+Knapsack,Memoization,15,0.001491200178861618,1568,capacity_105
+Knapsack,Tabulation,15,0.0011799000203609467,1575,capacity_105
+Knapsack,Optimized,15,0.0007231999188661575,1415,capacity_105
+Knapsack,Memoization,20,0.005484800087288022,3286,capacity_141
+Knapsack,Tabulation,20,0.003606699872761965,2820,capacity_141
+Knapsack,Optimized,20,0.0021210999693721533,2605,capacity_141
+Knapsack,Memoization,25,0.008038099855184555,5263,capacity_175
+Knapsack,Tabulation,25,0.0038960000965744257,4375,capacity_175
+Knapsack,Optimized,25,0.0020787001121789217,4107,capacity_175
+LCS,Brute Force,10,0.008577700005844235,1024,length_10
+LCS,Tabulation,10,0.0001472998410463333,100,length_10
+LCS,Optimized,10,6.95998314768076e-05,100,length_10
+LCS,Tabulation,15,0.0001775999553501606,225,length_15
+LCS,Optimized,15,0.00014770007692277431,225,length_15
+LCS,Tabulation,20,0.0003353999927639961,400,length_20
+LCS,Optimized,20,0.00028929999098181725,400,length_20
+LCS,Tabulation,25,0.000426099868491292,625,length_25
+LCS,Optimized,25,0.000372299924492836,625,length_25
+Coin Change,Brute Force,10,0.0007789998780936003,544,coins_3
+Coin Change,Memoization,10,4.639988765120506e-05,31,coins_3
+Coin Change,Tabulation,10,1.8999911844730377e-05,30,coins_3
+Coin Change,Memoization,20,0.0001946000847965479,61,coins_3
+Coin Change,Tabulation,20,5.559995770454407e-05,60,coins_3
+Coin Change,Memoization,30,0.0006997000891715288,91,coins_3
+Coin Change,Tabulation,30,4.719989374279976e-05,90,coins_3
+Coin Change,Memoization,40,0.00036639999598264694,121,coins_3
+Coin Change,Tabulation,40,6.449990905821323e-05,120,coins_3
+Coin Change,Memoization,50,0.0002437999937683344,151,coins_3
+Coin Change,Tabulation,50,8.370005525648594e-05,150,coins_3
+Coin Change,Brute Force,10,0.0005316999740898609,313,coins_3
+Coin Change,Memoization,10,6.669992581009865e-05,31,coins_3
+Coin Change,Tabulation,10,2.200016751885414e-05,30,coins_3
+Matrix Chain,Brute Force,4,4.369998350739479e-05,13,matrices_4
+Matrix Chain,Tabulation,4,2.0900042727589607e-05,10,matrices_4
+Matrix Chain,Brute Force,5,8.819997310638428e-05,40,matrices_5
+Matrix Chain,Tabulation,5,3.660004585981369e-05,20,matrices_5
+Matrix Chain,Brute Force,6,0.00013950001448392868,121,matrices_6
+Matrix Chain,Tabulation,6,5.879998207092285e-05,35,matrices_6
+Matrix Chain,Tabulation,7,8.019991219043732e-05,56,matrices_7
+Matrix Chain,Tabulation,8,0.00010179984383285046,84,matrices_8
