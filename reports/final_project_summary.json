@@ -1,0 +1,93 @@
+{
+  "project_summary": {
+    "project_name": "Algorithm Challenges: Optimization & Analysis",
+    "author": "Awande Gcabashe",
+    "date": "2026-01-05",
+    "files_completed": 6,
+    "algorithms_implemented": 19,
+    "datasets_analyzed": 0,
+    "benchmark_runs": 0,
+    "visualizations_created": 18,
+    "reports_generated": 7
+  },
+  "performance_insights": [
+    {
+      "category": "Sorting",
+      "fastest": "Python sorted",
+      "slowest": "Bubble Sort",
+      "speed_difference": "37478x",
+      "dataset_size": 50000,
+      "key_insight": "Python sorted is 37478x faster than Bubble Sort for n=50,000"
+    },
+    {
+      "category": "Searching",
+      "fastest": "Binary Search",
+      "slowest": "Linear Search",
+      "speed_difference": "5x",
+      "dataset_size": 20000,
+      "key_insight": "Binary search is 5x faster than linear search for n=20,000"
+    },
+    {
+      "category": "Recursion",
+      "fastest": "Fibonacci Iterative",
+      "slowest": "Fibonacci Recursive",
+      "speed_difference": "176456x",
+      "problem_size": 5,
+      "key_insight": "Fibonacci Iterative is 176456x faster than Fibonacci Recursive for Fibonacci calculation"
+    }
+  ],
+  "generated_files": {
+    "data_files": [
+      "dense_search_dataset.csv",
+      "dp_benchmarks.csv",
+      "dp_datasets.json",
+      "duplicates_dataset.csv",
+      "grades_search_dataset.csv",
+      "large_dataset.csv",
+      "large_search_dataset.csv",
+      "medium_dataset.csv",
+      "medium_search_dataset.csv",
+      "recursion_benchmarks.csv",
+      "reverse_sorted_dataset.csv",
+      "search_benchmarks_optimized.csv",
+      "small_dataset.csv",
+      "small_search_dataset.csv",
+      "sorted_dataset.csv",
+      "sorting_benchmarks.csv",
+      "sparse_search_dataset.csv",
+      "uniform_search_dataset.csv",
+      "xlarge_dataset.csv",
+      "xlarge_search_dataset.csv"
+    ],
+    "visualizations": [
+      "01_sorting_time_comparison.png",
+      "02_time_complexity_growth.png",
+      "03_comparison_analysis.png",
+      "04_edge_case_analysis.png",
+      "05_search_time_comparison.png",
+      "06_search_comparisons.png",
+      "07_search_success_rates.png",
+      "08_factorial_performance.png",
+      "09_fibonacci_performance.png",
+      "10_hanoi_growth.png",
+      "11_recursion_operations.png",
+      "12_fibonacci_dp_performance.png",
+      "13_knapsack_performance.png",
+      "14_dp_operations_comparison.png",
+      "15_dp_speedup.png",
+      "16_cross_algorithm_comparison.png",
+      "17_algorithm_performance_heatmap.png",
+      "18_executive_dashboard.png"
+    ],
+    "reports": [
+      "algorithm_comparison_report.txt",
+      "dp_algorithm_report.txt",
+      "final_project_report.txt",
+      "final_project_summary.json",
+      "recursion_algorithm_report.txt",
+      "search_algorithm_report.txt",
+      "sorting_algorithm_report.txt"
+    ]
+  },
+  "timestamp": "2026-01-05T16:14:32.603439"
+}
