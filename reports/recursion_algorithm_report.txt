@@ -1,0 +1,82 @@
+
+======================================================================
+RECURSION ALGORITHM ANALYSIS REPORT
+======================================================================
+Generated: 2026-01-05 14:42:53
+Author: Awande Gcabashe
+Project: Algorithm Challenges - File 3
+
+1. EXECUTIVE SUMMARY
+----------------------------------------------------------------------
+• Algorithms Tested: 4 categories, 13 implementations
+• Key Finding: Recursion elegant but often less efficient than iteration
+• Performance Winner: Iterative solutions for time and space efficiency
+• Memory Concerns: Recursion limited by stack depth
+• Dynamic Programming: Dramatically improves recursive performance
+
+2. ALGORITHM CATEGORIES ANALYZED
+----------------------------------------------------------------------
+A. FACTORIAL CALCULATION
+   • Recursive: Elegant but O(n) space for call stack
+   • Iterative: Most efficient - O(1) space
+   • Memoization: Useful for repeated calculations
+
+B. FIBONACCI SEQUENCE
+   • Naive Recursive: Exponential O(2^n) time - impractical for n>40
+   • Iterative: Linear O(n) time, constant space
+   • Memoization (Top-down DP): Linear time with memoization
+   • Bottom-up DP: Most efficient dynamic programming approach
+
+C. TOWER OF HANOI
+   • Recursive: Classic divide-and-conquer example
+   • Iterative: Simulates recursion with explicit stack
+   • Both require O(2^n) moves - exponential complexity
+
+D. BINARY TREE TRAVERSAL
+   • Recursive: Natural for tree structures
+   • Iterative: Uses explicit stack, same time complexity
+   • Space: Both O(h) where h = tree height
+
+3. PERFORMANCE INSIGHTS
+----------------------------------------------------------------------
+
+4. TIME COMPLEXITY VERIFICATION
+----------------------------------------------------------------------
+• Factorial: Confirmed O(n) for all implementations
+• Fibonacci: Confirmed O(2^n) for naive recursion, O(n) for optimized
+• Tower of Hanoi: Confirmed O(2^n) exponential growth
+• Tree Traversal: Confirmed O(n) linear time complexity
+
+5. SPACE COMPLEXITY ANALYSIS
+----------------------------------------------------------------------
+• Recursive solutions: Use call stack (O(n) or O(h))
+• Iterative solutions: Use explicit data structures (often O(1) or O(n))
+• Dynamic Programming: Trades space for time efficiency
+• Memory limits: Recursion depth limited by system constraints
+
+6. PRACTICAL RECOMMENDATIONS
+----------------------------------------------------------------------
+1. Use recursion for: Tree/graph traversal, divide-and-conquer, elegant solutions
+2. Use iteration for: Performance-critical code, large inputs, memory constraints
+3. Use dynamic programming: When recursion has overlapping subproblems
+4. Consider stack overflow: Test recursion depth limits
+5. Profile performance: Always benchmark recursive vs iterative solutions
+
+7. FILES GENERATED
+----------------------------------------------------------------------
+• data/recursion_benchmarks.csv - Complete benchmark data
+• visualizations/08_factorial_performance.png - Factorial algorithms
+• visualizations/09_fibonacci_performance.png - Fibonacci algorithms
+• visualizations/10_hanoi_growth.png - Tower of Hanoi moves
+• visualizations/11_recursion_operations.png - Operations comparison
+
+8. TECHNICAL NOTES
+----------------------------------------------------------------------
+• Recursion limit tested: Up to 10,000 depth
+• Exponential algorithms: Become impractical beyond n=40
+• Memory profiling: Consider both time and space complexity
+• Algorithm choice: Depends on problem constraints and requirements
+
+======================================================================
+END OF REPORT
+======================================================================
