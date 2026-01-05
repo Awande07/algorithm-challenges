@@ -1,0 +1,63 @@
+
+======================================================================
+SORTING ALGORITHM ANALYSIS REPORT
+======================================================================
+Generated: 2026-01-05 12:41:31
+Author: Awande Gcabashe
+Dataset Sizes: 100, 1,000, 10,000, 50,000 elements
+
+1. ALGORITHM IMPLEMENTATIONS
+----------------------------------------------------------------------
+• Bubble Sort: Implemented with early termination optimization
+• Quick Sort: Iterative implementation with Lomuto partition
+• Merge Sort: Recursive implementation with O(n) space
+• Python sorted(): Built-in TimSort for comparison
+
+2. PERFORMANCE SUMMARY
+----------------------------------------------------------------------
+Fastest Algorithm by Dataset Size:
+• Small (100): Python sorted (0.000130s)
+• Medium (1,000): Python sorted (0.000842s)
+• Large (10,000): Python sorted (0.006124s)
+• XLarge (50,000): Python sorted (0.026828s)
+
+3. TIME COMPLEXITY OBSERVATIONS
+----------------------------------------------------------------------
+• Bubble Sort: Shows quadratic growth as expected
+• Quick Sort: O(n log n) behavior on random data
+• Merge Sort: Consistent O(n log n) performance
+• Python sorted(): Highly optimized, fastest overall
+
+4. MEMORY USAGE
+----------------------------------------------------------------------
+• Bubble Sort, Quick Sort: O(1) auxiliary space (in-place)
+• Merge Sort: O(n) auxiliary space
+• Python sorted(): O(n) space (creates new list)
+
+5. BEST USE CASES
+----------------------------------------------------------------------
+• Small datasets (<100): Any algorithm works
+• Medium datasets (100-10,000): Quick Sort or Merge Sort
+• Large datasets (>10,000): Python sorted() or Merge Sort
+• Memory-constrained: Bubble Sort or Quick Sort
+• Stable sort required: Merge Sort or Python sorted()
+
+6. FILES GENERATED
+----------------------------------------------------------------------
+• data/sorting_benchmarks.csv - Complete benchmark data
+• visualizations/01_sorting_time_comparison.png - Performance comparison
+• visualizations/02_time_complexity_growth.png - Complexity growth
+• visualizations/03_comparison_analysis.png - Comparison counts
+• visualizations/04_edge_case_analysis.png - Edge case performance
+
+7. RECOMMENDATIONS
+----------------------------------------------------------------------
+1. For general use: Python's sorted() is optimal
+2. For educational purposes: Implement all to understand trade-offs
+3. For memory constraints: Use Quick Sort with careful pivot selection
+4. For stable sorting: Use Merge Sort
+5. For nearly sorted data: Bubble Sort with early termination
+
+======================================================================
+END OF REPORT
+======================================================================
